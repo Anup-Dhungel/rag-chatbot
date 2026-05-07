@@ -36,7 +36,7 @@ dotenv
 └── README.md                     # Project documentation
 ⚙️ Installation
 1️⃣ Clone the repository
-git clone https://github.com/your-username/rag-chatbot.git
+git clone https://github.com/Anup-Dhungel/rag-chatbot.git
 cd rag-chatbot
 2️⃣ Create virtual environment
 python -m venv venv
